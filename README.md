@@ -42,20 +42,20 @@ La base clínica se puede sumar directamente, mientras que en la operacional hay
 ## Funcionamiento
 
 ```mermaid
-flowchart TD
+flowchart LR
     csv[("Archivos anuales<br/>del DEIS")]:::fuente
-    catalogo[("Catálogo de establecimientos<br/>y maestro de comunas")]:::fuente
+    catalogo[("Catálogo de<br/>establecimientos<br/>y comunas")]:::fuente
     cie[("Causas en CIE-11<br/>deis-cie11")]:::fuente
 
     csv --> copias["Lectura por año,<br/>sin filas repetidas"]:::paso
-    copias --> conocido{{"¿Están todos los establecimientos<br/>y causas?"}}:::pregunta
+    copias --> conocido{{"¿Están todos los<br/>establecimientos<br/>y causas?"}}:::pregunta
     catalogo --> conocido
     cie --> conocido
     conocido -->|no| falta["Se interrumpe e indica<br/>cuál falta"]:::paso
-    conocido -->|sí| union["Código vigente, ubicación<br/>y código CIE-11"]:::paso
-    union --> fdb(["fdb, base completa"]):::fuente
-    fdb -->|"causas de atención"| bdc(["bdc, base clínica"]):::fuente
-    fdb -->|"totales y hospitalizaciones"| bdo(["bdo, base operacional"]):::fuente
+    conocido -->|sí| union["Código vigente,<br/>ubicación<br/>y CIE-11"]:::paso
+    union --> fdb(["fdb<br/>base completa"]):::fuente
+    fdb -->|causas| bdc(["bdc<br/>base clínica"]):::fuente
+    fdb -->|"totales y<br/>hospitalizaciones"| bdo(["bdo<br/>base operacional"]):::fuente
 
     classDef fuente fill:#0b2a4a,stroke:#8b8377,color:#ffffff
     classDef paso fill:#1c2530,stroke:#8b8377,color:#ffffff
