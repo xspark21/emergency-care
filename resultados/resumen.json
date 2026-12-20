@@ -1,0 +1,2018 @@
+{
+ "registros": 55649721,
+ "atenciones": 120380849,
+ "total_formulario": 120371132,
+ "hospitalizaciones": 4018560,
+ "establecimientos": 800,
+ "sin_coordenadas": 27,
+ "dias": 1479044,
+ "dias_faltantes": 30595,
+ "dias_en_cero": 44245,
+ "por_año": [
+  {
+   "año": 2019,
+   "registros": 4541022,
+   "establecimientos": 475,
+   "dias": 168186,
+   "dias_faltantes": 2548,
+   "dias_en_cero": 1113,
+   "total_formulario": 17836678,
+   "atenciones": 17836678,
+   "hospitalizaciones": 576657
+  },
+  {
+   "año": 2020,
+   "registros": 6446646,
+   "establecimientos": 607,
+   "dias": 194541,
+   "dias_faltantes": 5515,
+   "dias_en_cero": 3839,
+   "total_formulario": 11382496,
+   "atenciones": 11392213,
+   "hospitalizaciones": 489006
+  },
+  {
+   "año": 2021,
+   "registros": 8816240,
+   "establecimientos": 635,
+   "dias": 220406,
+   "dias_faltantes": 5074,
+   "dias_en_cero": 8163,
+   "total_formulario": 13851594,
+   "atenciones": 13851594,
+   "hospitalizaciones": 533853
+  },
+  {
+   "año": 2022,
+   "registros": 8926307,
+   "establecimientos": 638,
+   "dias": 223158,
+   "dias_faltantes": 3850,
+   "dias_en_cero": 8425,
+   "total_formulario": 19491232,
+   "atenciones": 19491232,
+   "hospitalizaciones": 546501
+  },
+  {
+   "año": 2023,
+   "registros": 8898920,
+   "establecimientos": 641,
+   "dias": 222473,
+   "dias_faltantes": 4473,
+   "dias_en_cero": 7354,
+   "total_formulario": 19194227,
+   "atenciones": 19194227,
+   "hospitalizaciones": 611933
+  },
+  {
+   "año": 2024,
+   "registros": 8973200,
+   "establecimientos": 640,
+   "dias": 224330,
+   "dias_faltantes": 4288,
+   "dias_en_cero": 7640,
+   "total_formulario": 19436048,
+   "atenciones": 19436048,
+   "hospitalizaciones": 633303
+  },
+  {
+   "año": 2025,
+   "registros": 9047386,
+   "establecimientos": 650,
+   "dias": 225950,
+   "dias_faltantes": 4847,
+   "dias_en_cero": 7711,
+   "total_formulario": 19178857,
+   "atenciones": 19178857,
+   "hospitalizaciones": 627307
+  }
+ ],
+ "causas": [
+  {
+   "IdCausa": 21,
+   "CausaCIE11": "NC",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "atenciones": 64109492,
+   "desde": "2019-01-01",
+   "glosa": "Total demás causas"
+  },
+  {
+   "IdCausa": 10,
+   "CausaCIE11": "CA07.0",
+   "DescripcionCIE11": "Acute upper respiratory infection, site unspecified",
+   "precision_semantica": "Exacta",
+   "atenciones": 19445909,
+   "desde": "2019-01-01",
+   "glosa": "IRA alta"
+  },
+  {
+   "IdCausa": 20,
+   "CausaCIE11": "PL2Z",
+   "DescripcionCIE11": "External causes of morbidity or mortality, unspecified",
+   "precision_semantica": "Proxy",
+   "atenciones": 12583821,
+   "desde": "2019-01-01",
+   "glosa": "Otras causas externas"
+  },
+  {
+   "IdCausa": 31,
+   "CausaCIE11": "RA01.1",
+   "DescripcionCIE11": "COVID-19, virus not identified",
+   "precision_semantica": "Exacta",
+   "atenciones": 5058906,
+   "desde": "2020-01-01",
+   "glosa": "COVID-19, virus no identificado"
+  },
+  {
+   "IdCausa": 3,
+   "CausaCIE11": "CA4Z",
+   "DescripcionCIE11": "Lung infections, unspecified",
+   "precision_semantica": "Proxy",
+   "atenciones": 4071700,
+   "desde": "2019-01-01",
+   "glosa": "Bronquitis/bronquiolitis aguda"
+  },
+  {
+   "IdCausa": 29,
+   "CausaCIE11": "1A40.Z",
+   "DescripcionCIE11": "Infectious gastroenteritis or colitis without specification of infectious agent",
+   "precision_semantica": "Exacta",
+   "atenciones": 3947604,
+   "desde": "2019-01-01",
+   "glosa": "Diarrea aguda"
+  },
+  {
+   "IdCausa": 6,
+   "CausaCIE11": "CB7Z",
+   "DescripcionCIE11": "Diseases of the respiratory system, unspecified",
+   "precision_semantica": "Proxy",
+   "atenciones": 2252671,
+   "desde": "2019-01-01",
+   "glosa": "Otra causa respiratoria"
+  },
+  {
+   "IdCausa": 17,
+   "CausaCIE11": "BE2Y",
+   "DescripcionCIE11": "Other specified diseases of the circulatory system",
+   "precision_semantica": "Proxy",
+   "atenciones": 1230563,
+   "desde": "2019-01-01",
+   "glosa": "Otras causas circulatorias"
+  },
+  {
+   "IdCausa": 5,
+   "CausaCIE11": "CA40",
+   "DescripcionCIE11": "Pneumonia",
+   "precision_semantica": "Exacta",
+   "atenciones": 1186186,
+   "desde": "2019-01-01",
+   "glosa": "Neumonía"
+  },
+  {
+   "IdCausa": 11,
+   "CausaCIE11": "CA2Z",
+   "DescripcionCIE11": "Lower respiratory tract disease, unspecified",
+   "precision_semantica": "Proxy",
+   "atenciones": 1174487,
+   "desde": "2019-01-01",
+   "glosa": "Crisis obstructiva bronquial"
+  },
+  {
+   "IdCausa": 30,
+   "CausaCIE11": "RA01.0",
+   "DescripcionCIE11": "COVID-19, virus identified",
+   "precision_semantica": "Exacta",
+   "atenciones": 979285,
+   "desde": "2020-01-01",
+   "glosa": "COVID-19, virus identificado"
+  },
+  {
+   "IdCausa": 19,
+   "CausaCIE11": "PA0Z",
+   "DescripcionCIE11": "Unintentional land transport traffic event injuring a user of unspecified land transport",
+   "precision_semantica": "Exacta",
+   "atenciones": 903338,
+   "desde": "2019-01-01",
+   "glosa": "Accidentes del tránsito"
+  },
+  {
+   "IdCausa": 40,
+   "CausaCIE11": "6E8Z",
+   "DescripcionCIE11": "Mental, behavioural or neurodevelopmental disorders, unspecified",
+   "precision_semantica": "Proxy",
+   "atenciones": 814550,
+   "desde": "2020-01-01",
+   "glosa": "Trastornos neuróticos, por estrés y somatomorfos"
+  },
+  {
+   "IdCausa": 15,
+   "CausaCIE11": "BA03",
+   "DescripcionCIE11": "Hypertensive crisis",
+   "precision_semantica": "Exacta",
+   "atenciones": 762437,
+   "desde": "2019-01-01",
+   "glosa": "Crisis hipertensiva"
+  },
+  {
+   "IdCausa": 4,
+   "CausaCIE11": "1E32",
+   "DescripcionCIE11": "Influenza, virus not identified",
+   "precision_semantica": "Exacta",
+   "atenciones": 498623,
+   "desde": "2019-01-01",
+   "glosa": "Influenza"
+  },
+  {
+   "IdCausa": 41,
+   "CausaCIE11": "6E8Y",
+   "DescripcionCIE11": "Other specified mental, behavioural or neurodevelopmental disorders",
+   "precision_semantica": "Proxy",
+   "atenciones": 315264,
+   "desde": "2020-01-01",
+   "glosa": "Otros trastornos mentales"
+  },
+  {
+   "IdCausa": 14,
+   "CausaCIE11": "8B20",
+   "DescripcionCIE11": "Stroke not known if ischaemic or haemorrhagic",
+   "precision_semantica": "Exacta",
+   "atenciones": 299844,
+   "desde": "2019-01-01",
+   "glosa": "Accidente vascular encefálico"
+  },
+  {
+   "IdCausa": 16,
+   "CausaCIE11": "BC9Z",
+   "DescripcionCIE11": "Cardiac arrhythmia, unspecified",
+   "precision_semantica": "Proxy",
+   "atenciones": 221964,
+   "desde": "2019-01-01",
+   "glosa": "Arritmia grave"
+  },
+  {
+   "IdCausa": 38,
+   "CausaCIE11": "6C4Z",
+   "DescripcionCIE11": "Disorders due to substance use, unspecified",
+   "precision_semantica": "Exacta",
+   "atenciones": 144687,
+   "desde": "2020-01-01",
+   "glosa": "Trastornos por uso de sustancias psicoactivas"
+  },
+  {
+   "IdCausa": 13,
+   "CausaCIE11": "BA41",
+   "DescripcionCIE11": "Acute myocardial infarction",
+   "precision_semantica": "Exacta",
+   "atenciones": 143508,
+   "desde": "2019-01-01",
+   "glosa": "Infarto agudo miocardio"
+  },
+  {
+   "IdCausa": 39,
+   "CausaCIE11": "6A8Z",
+   "DescripcionCIE11": "Mood disorders, unspecified",
+   "precision_semantica": "Exacta",
+   "atenciones": 135984,
+   "desde": "2020-01-01",
+   "glosa": "Trastornos del humor"
+  },
+  {
+   "IdCausa": 37,
+   "CausaCIE11": "MB26.A",
+   "DescripcionCIE11": "Suicidal ideation",
+   "precision_semantica": "Exacta",
+   "atenciones": 54588,
+   "desde": "2020-01-01",
+   "glosa": "Ideación suicida"
+  },
+  {
+   "IdCausa": 35,
+   "CausaCIE11": "PD3Z",
+   "DescripcionCIE11": "Intentional self-harm, unspecified",
+   "precision_semantica": "Exacta",
+   "atenciones": 45246,
+   "desde": "2020-01-01",
+   "glosa": "Lesiones autoinfligidas intencionalmente"
+  },
+  {
+   "IdCausa": 43,
+   "CausaCIE11": "PB1Z",
+   "DescripcionCIE11": "Unintentional exposure to unspecified thermal mechanism",
+   "precision_semantica": "Proxy",
+   "atenciones": 192,
+   "desde": "2025-01-01",
+   "glosa": "Quemaduras, exposición al humo, fuego y calor"
+  }
+ ],
+ "formulario": [
+  {
+   "IdCausa": 1,
+   "glosa": "Total atenciones de urgencia",
+   "seccion": "atenciones",
+   "CausaCIE11": "OP00",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "-",
+   "es_total": true,
+   "desde": 2019,
+   "total": 120371132,
+   "glosa_deis": "SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA"
+  },
+  {
+   "IdCausa": 2,
+   "glosa": "Total causas sistema respiratorio",
+   "seccion": "atenciones",
+   "CausaCIE11": "12",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2019,
+   "total": 28629576,
+   "glosa_deis": "TOTAL CAUSAS SISTEMA RESPIRATORIO"
+  },
+  {
+   "IdCausa": 3,
+   "glosa": "Bronquitis/bronquiolitis aguda",
+   "seccion": "atenciones",
+   "CausaCIE11": "CA4Z",
+   "DescripcionCIE11": "Lung infections, unspecified",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2019,
+   "total": 4071700,
+   "glosa_deis": "Bronquitis/bronquiolitis aguda (J20-J21)"
+  },
+  {
+   "IdCausa": 4,
+   "glosa": "Influenza",
+   "seccion": "atenciones",
+   "CausaCIE11": "1E32",
+   "DescripcionCIE11": "Influenza, virus not identified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2019,
+   "total": 498623,
+   "glosa_deis": "Influenza (J09-J11)"
+  },
+  {
+   "IdCausa": 5,
+   "glosa": "Neumonía",
+   "seccion": "atenciones",
+   "CausaCIE11": "CA40",
+   "DescripcionCIE11": "Pneumonia",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2019,
+   "total": 1186186,
+   "glosa_deis": "Neumonía (J12-J18)"
+  },
+  {
+   "IdCausa": 6,
+   "glosa": "Otra causa respiratoria",
+   "seccion": "atenciones",
+   "CausaCIE11": "CB7Z",
+   "DescripcionCIE11": "Diseases of the respiratory system, unspecified",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2019,
+   "total": 2252671,
+   "glosa_deis": "Otra causa respiratoria (J22, J30-J39, J47, J60-J98)"
+  },
+  {
+   "IdCausa": 7,
+   "glosa": "Hospitalizaciones, sistema respiratorio",
+   "seccion": "hospitalizaciones",
+   "CausaCIE11": "12",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2019,
+   "total": 495846,
+   "glosa_deis": "CAUSAS SISTEMA RESPIRATORIO"
+  },
+  {
+   "IdCausa": 8,
+   "glosa": "Hospitalizaciones, demás causas",
+   "seccion": "hospitalizaciones",
+   "CausaCIE11": "NC",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2019,
+   "total": 2345304,
+   "glosa_deis": "LAS DEMÁS CAUSAS"
+  },
+  {
+   "IdCausa": 10,
+   "glosa": "IRA alta",
+   "seccion": "atenciones",
+   "CausaCIE11": "CA07.0",
+   "DescripcionCIE11": "Acute upper respiratory infection, site unspecified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2019,
+   "total": 19445909,
+   "glosa_deis": "IRA Alta (J00-J06)"
+  },
+  {
+   "IdCausa": 11,
+   "glosa": "Crisis obstructiva bronquial",
+   "seccion": "atenciones",
+   "CausaCIE11": "CA2Z",
+   "DescripcionCIE11": "Lower respiratory tract disease, unspecified",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2019,
+   "total": 1174487,
+   "glosa_deis": "Crisis obstructiva bronquial (J40-J46)"
+  },
+  {
+   "IdCausa": 12,
+   "glosa": "Total causas sistema circulatorio",
+   "seccion": "atenciones",
+   "CausaCIE11": "11",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2019,
+   "total": 2658316,
+   "glosa_deis": "TOTAL CAUSAS SISTEMA CIRCULATORIO"
+  },
+  {
+   "IdCausa": 13,
+   "glosa": "Infarto agudo miocardio",
+   "seccion": "atenciones",
+   "CausaCIE11": "BA41",
+   "DescripcionCIE11": "Acute myocardial infarction",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2019,
+   "total": 143508,
+   "glosa_deis": "Infarto agudo miocardio"
+  },
+  {
+   "IdCausa": 14,
+   "glosa": "Accidente vascular encefálico",
+   "seccion": "atenciones",
+   "CausaCIE11": "8B20",
+   "DescripcionCIE11": "Stroke not known if ischaemic or haemorrhagic",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2019,
+   "total": 299844,
+   "glosa_deis": "Accidente vascular encefálico"
+  },
+  {
+   "IdCausa": 15,
+   "glosa": "Crisis hipertensiva",
+   "seccion": "atenciones",
+   "CausaCIE11": "BA03",
+   "DescripcionCIE11": "Hypertensive crisis",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2019,
+   "total": 762437,
+   "glosa_deis": "Crisis hipertensiva"
+  },
+  {
+   "IdCausa": 16,
+   "glosa": "Arritmia grave",
+   "seccion": "atenciones",
+   "CausaCIE11": "BC9Z",
+   "DescripcionCIE11": "Cardiac arrhythmia, unspecified",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2019,
+   "total": 221964,
+   "glosa_deis": "Arritmia grave"
+  },
+  {
+   "IdCausa": 17,
+   "glosa": "Otras causas circulatorias",
+   "seccion": "atenciones",
+   "CausaCIE11": "BE2Y",
+   "DescripcionCIE11": "Other specified diseases of the circulatory system",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2019,
+   "total": 1230563,
+   "glosa_deis": "Otras causas circulatorias"
+  },
+  {
+   "IdCausa": 18,
+   "glosa": "Total traumatismos y envenenamientos",
+   "seccion": "atenciones",
+   "CausaCIE11": "22",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2019,
+   "total": 13532597,
+   "glosa_deis": "TOTAL TRAUMATISMOS Y ENVENENAMIENTO"
+  },
+  {
+   "IdCausa": 19,
+   "glosa": "Accidentes del tránsito",
+   "seccion": "atenciones",
+   "CausaCIE11": "PA0Z",
+   "DescripcionCIE11": "Unintentional land transport traffic event injuring a user of unspecified land transport",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2019,
+   "total": 903338,
+   "glosa_deis": "Accidentes del tránsito"
+  },
+  {
+   "IdCausa": 20,
+   "glosa": "Otras causas externas",
+   "seccion": "atenciones",
+   "CausaCIE11": "PL2Z",
+   "DescripcionCIE11": "External causes of morbidity or mortality, unspecified",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2019,
+   "total": 12583821,
+   "glosa_deis": "Otras causas externas"
+  },
+  {
+   "IdCausa": 21,
+   "glosa": "Total demás causas",
+   "seccion": "atenciones",
+   "CausaCIE11": "NC",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2019,
+   "total": 64109492,
+   "glosa_deis": "TOTAL DEMÁS CAUSAS"
+  },
+  {
+   "IdCausa": 22,
+   "glosa": "Hospitalizaciones, sistema circulatorio",
+   "seccion": "hospitalizaciones",
+   "CausaCIE11": "11",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2019,
+   "total": 473361,
+   "glosa_deis": "CAUSAS SISTEMA CIRCULATORIO"
+  },
+  {
+   "IdCausa": 23,
+   "glosa": "Hospitalizaciones, traumatismos y envenenamientos",
+   "seccion": "hospitalizaciones",
+   "CausaCIE11": "22",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2019,
+   "total": 450999,
+   "glosa_deis": "TRAUMATISMOS Y ENVENENAMIENTOS"
+  },
+  {
+   "IdCausa": 24,
+   "glosa": "Cirugías de urgencia",
+   "seccion": "otros",
+   "CausaCIE11": "OP00",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "-",
+   "es_total": true,
+   "desde": 2019,
+   "total": 517984,
+   "glosa_deis": "CIRUGÍAS DE URGENCIA"
+  },
+  {
+   "IdCausa": 25,
+   "glosa": "Total de hospitalizaciones",
+   "seccion": "hospitalizaciones",
+   "CausaCIE11": "OP00",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "-",
+   "es_total": true,
+   "desde": 2019,
+   "total": 4018560,
+   "glosa_deis": "SECCIÓN 2. TOTAL DE HOSPITALIZACIONES"
+  },
+  {
+   "IdCausa": 27,
+   "glosa": "Pacientes en espera de hospitalización",
+   "seccion": "espera",
+   "CausaCIE11": "OP00",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "-",
+   "es_total": false,
+   "desde": 2019,
+   "total": 0,
+   "glosa_deis": "Pacientes en espera de hospitalización"
+  },
+  {
+   "IdCausa": 28,
+   "glosa": "Pacientes que esperan cama menos de 12 horas",
+   "seccion": "espera",
+   "CausaCIE11": "OP00",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "-",
+   "es_total": false,
+   "desde": 2019,
+   "total": 0,
+   "glosa_deis": "Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria"
+  },
+  {
+   "IdCausa": 29,
+   "glosa": "Diarrea aguda",
+   "seccion": "atenciones",
+   "CausaCIE11": "1A40.Z",
+   "DescripcionCIE11": "Infectious gastroenteritis or colitis without specification of infectious agent",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2019,
+   "total": 3947604,
+   "glosa_deis": "DIARREA AGUDA (A00-A09)"
+  },
+  {
+   "IdCausa": 30,
+   "glosa": "COVID-19, virus identificado",
+   "seccion": "atenciones",
+   "CausaCIE11": "RA01.0",
+   "DescripcionCIE11": "COVID-19, virus identified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2020,
+   "total": 979285,
+   "glosa_deis": "Covid-19, Virus identificado U07.1"
+  },
+  {
+   "IdCausa": 31,
+   "glosa": "COVID-19, virus no identificado",
+   "seccion": "atenciones",
+   "CausaCIE11": "RA01.1",
+   "DescripcionCIE11": "COVID-19, virus not identified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2020,
+   "total": 5058906,
+   "glosa_deis": "Covid-19, Virus no identificado U07.2"
+  },
+  {
+   "IdCausa": 32,
+   "glosa": "Hospitalizaciones, COVID-19, virus identificado",
+   "seccion": "hospitalizaciones",
+   "CausaCIE11": "RA01.0",
+   "DescripcionCIE11": "COVID-19, virus identified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2020,
+   "total": 60608,
+   "glosa_deis": "COVID-19, VIRUS IDENTIFICADO U07.1"
+  },
+  {
+   "IdCausa": 33,
+   "glosa": "Hospitalizaciones, COVID-19, virus no identificado",
+   "seccion": "hospitalizaciones",
+   "CausaCIE11": "RA01.1",
+   "DescripcionCIE11": "COVID-19, virus not identified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2020,
+   "total": 76464,
+   "glosa_deis": "COVID-19, VIRUS NO IDENTIFICADO U07.2"
+  },
+  {
+   "IdCausa": 34,
+   "glosa": "Total demanda",
+   "seccion": "otros",
+   "CausaCIE11": "OP00",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "-",
+   "es_total": true,
+   "desde": 2020,
+   "total": 106593586,
+   "glosa_deis": "TOTAL DEMANDA"
+  },
+  {
+   "IdCausa": 35,
+   "glosa": "Lesiones autoinfligidas intencionalmente",
+   "seccion": "atenciones",
+   "CausaCIE11": "PD3Z",
+   "DescripcionCIE11": "Intentional self-harm, unspecified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2020,
+   "total": 45246,
+   "glosa_deis": "Lesiones autoinfligidas intencionalmente (X60-X84)"
+  },
+  {
+   "IdCausa": 36,
+   "glosa": "Total causas de trastornos mentales",
+   "seccion": "atenciones",
+   "CausaCIE11": "06",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2020,
+   "total": 1465073,
+   "glosa_deis": "TOTAL CAUSAS DE TRASTORNOS MENTALES (F00-F99)"
+  },
+  {
+   "IdCausa": 37,
+   "glosa": "Ideación suicida",
+   "seccion": "atenciones",
+   "CausaCIE11": "MB26.A",
+   "DescripcionCIE11": "Suicidal ideation",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2020,
+   "total": 54588,
+   "glosa_deis": "Ideación Suicida (R45.8)"
+  },
+  {
+   "IdCausa": 38,
+   "glosa": "Trastornos por uso de sustancias psicoactivas",
+   "seccion": "atenciones",
+   "CausaCIE11": "6C4Z",
+   "DescripcionCIE11": "Disorders due to substance use, unspecified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2020,
+   "total": 144687,
+   "glosa_deis": "Trastornos mentales y del comportamiento debidos al uso de sustancias psicoactivas (F10-F19)"
+  },
+  {
+   "IdCausa": 39,
+   "glosa": "Trastornos del humor",
+   "seccion": "atenciones",
+   "CausaCIE11": "6A8Z",
+   "DescripcionCIE11": "Mood disorders, unspecified",
+   "precision_semantica": "Exacta",
+   "es_total": false,
+   "desde": 2020,
+   "total": 135984,
+   "glosa_deis": "Trastornos del Humor (Afectivos) (F30-F39)"
+  },
+  {
+   "IdCausa": 40,
+   "glosa": "Trastornos neuróticos, por estrés y somatomorfos",
+   "seccion": "atenciones",
+   "CausaCIE11": "6E8Z",
+   "DescripcionCIE11": "Mental, behavioural or neurodevelopmental disorders, unspecified",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2020,
+   "total": 814550,
+   "glosa_deis": "Trastornos neuróticos, trastornos relacionados con el estrés y trastornos somatomorfos (F40-F48) Incluído el trastorno de pánico (F41.0)"
+  },
+  {
+   "IdCausa": 41,
+   "glosa": "Otros trastornos mentales",
+   "seccion": "atenciones",
+   "CausaCIE11": "6E8Y",
+   "DescripcionCIE11": "Other specified mental, behavioural or neurodevelopmental disorders",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2020,
+   "total": 315264,
+   "glosa_deis": "Otros trastornos mentales no contenidos en las categorías anteriores"
+  },
+  {
+   "IdCausa": 42,
+   "glosa": "Hospitalizaciones, trastornos mentales",
+   "seccion": "hospitalizaciones",
+   "CausaCIE11": "06",
+   "DescripcionCIE11": "-",
+   "precision_semantica": "Agregada",
+   "es_total": true,
+   "desde": 2020,
+   "total": 116381,
+   "glosa_deis": "CAUSAS POR TRASTORNOS MENTALES (F00-F99)"
+  },
+  {
+   "IdCausa": 43,
+   "glosa": "Quemaduras, exposición al humo, fuego y calor",
+   "seccion": "atenciones",
+   "CausaCIE11": "PB1Z",
+   "DescripcionCIE11": "Unintentional exposure to unspecified thermal mechanism",
+   "precision_semantica": "Proxy",
+   "es_total": false,
+   "desde": 2025,
+   "total": 192,
+   "glosa_deis": "Lesiones por Quemaduras, exposición al humo, fuego, llamas, contacto con calor y sustancias calientes (Causa Externa X00-X19)"
+  }
+ ],
+ "por_region": [
+  {
+   "CodigoRegion": 1,
+   "region": "Tarapacá",
+   "comunas": 7,
+   "comunas_con_datos": 7,
+   "establecimientos": 25,
+   "atenciones": 3013334
+  },
+  {
+   "CodigoRegion": 2,
+   "region": "Antofagasta",
+   "comunas": 9,
+   "comunas_con_datos": 8,
+   "establecimientos": 26,
+   "atenciones": 3320769
+  },
+  {
+   "CodigoRegion": 3,
+   "region": "Atacama",
+   "comunas": 9,
+   "comunas_con_datos": 9,
+   "establecimientos": 23,
+   "atenciones": 2335253
+  },
+  {
+   "CodigoRegion": 4,
+   "region": "Coquimbo",
+   "comunas": 15,
+   "comunas_con_datos": 15,
+   "establecimientos": 43,
+   "atenciones": 4523883
+  },
+  {
+   "CodigoRegion": 5,
+   "region": "Valparaíso",
+   "comunas": 38,
+   "comunas_con_datos": 37,
+   "establecimientos": 93,
+   "atenciones": 11479304
+  },
+  {
+   "CodigoRegion": 6,
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": 33,
+   "comunas_con_datos": 31,
+   "establecimientos": 61,
+   "atenciones": 7508830
+  },
+  {
+   "CodigoRegion": 7,
+   "region": "Maule",
+   "comunas": 30,
+   "comunas_con_datos": 30,
+   "establecimientos": 61,
+   "atenciones": 10217937
+  },
+  {
+   "CodigoRegion": 8,
+   "region": "Biobío",
+   "comunas": 33,
+   "comunas_con_datos": 33,
+   "establecimientos": 86,
+   "atenciones": 14580750
+  },
+  {
+   "CodigoRegion": 9,
+   "region": "La Araucanía",
+   "comunas": 32,
+   "comunas_con_datos": 24,
+   "establecimientos": 49,
+   "atenciones": 6679737
+  },
+  {
+   "CodigoRegion": 10,
+   "region": "Los Lagos",
+   "comunas": 30,
+   "comunas_con_datos": 29,
+   "establecimientos": 55,
+   "atenciones": 6598423
+  },
+  {
+   "CodigoRegion": 11,
+   "region": "Aysén del General Carlos Ibáñez del Campo",
+   "comunas": 10,
+   "comunas_con_datos": 5,
+   "establecimientos": 6,
+   "atenciones": 880934
+  },
+  {
+   "CodigoRegion": 12,
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": 11,
+   "comunas_con_datos": 4,
+   "establecimientos": 10,
+   "atenciones": 1398930
+  },
+  {
+   "CodigoRegion": 13,
+   "region": "Metropolitana de Santiago",
+   "comunas": 52,
+   "comunas_con_datos": 51,
+   "establecimientos": 188,
+   "atenciones": 39220997
+  },
+  {
+   "CodigoRegion": 14,
+   "region": "Los Ríos",
+   "comunas": 12,
+   "comunas_con_datos": 12,
+   "establecimientos": 36,
+   "atenciones": 3534801
+  },
+  {
+   "CodigoRegion": 15,
+   "region": "Arica y Parinacota",
+   "comunas": 4,
+   "comunas_con_datos": 2,
+   "establecimientos": 6,
+   "atenciones": 1394864
+  },
+  {
+   "CodigoRegion": 16,
+   "region": "Ñuble",
+   "comunas": 21,
+   "comunas_con_datos": 21,
+   "establecimientos": 32,
+   "atenciones": 3692103
+  }
+ ],
+ "comunas_sin_datos": [
+  {
+   "CodigoRegion": 2,
+   "region": "Antofagasta",
+   "comuna": [
+    "Ollagüe"
+   ]
+  },
+  {
+   "CodigoRegion": 5,
+   "region": "Valparaíso",
+   "comuna": [
+    "Panquehue"
+   ]
+  },
+  {
+   "CodigoRegion": 6,
+   "region": "Libertador General Bernardo O'Higgins",
+   "comuna": [
+    "Palmilla",
+    "Pumanque"
+   ]
+  },
+  {
+   "CodigoRegion": 9,
+   "region": "La Araucanía",
+   "comuna": [
+    "Cholchol",
+    "Ercilla",
+    "Los Sauces",
+    "Lumaco",
+    "Melipeuco",
+    "Perquenco",
+    "Renaico",
+    "Teodoro Schmidt"
+   ]
+  },
+  {
+   "CodigoRegion": 10,
+   "region": "Los Lagos",
+   "comuna": [
+    "Curaco de Vélez"
+   ]
+  },
+  {
+   "CodigoRegion": 11,
+   "region": "Aysén del General Carlos Ibáñez del Campo",
+   "comuna": [
+    "Guaitecas",
+    "Lago Verde",
+    "O'Higgins",
+    "Río Ibáñez",
+    "Tortel"
+   ]
+  },
+  {
+   "CodigoRegion": 12,
+   "region": "Magallanes y de la Antártica Chilena",
+   "comuna": [
+    "Antártica",
+    "Laguna Blanca",
+    "Primavera",
+    "Río Verde",
+    "San Gregorio",
+    "Timaukel",
+    "Torres del Paine"
+   ]
+  },
+  {
+   "CodigoRegion": 13,
+   "region": "Metropolitana de Santiago",
+   "comuna": [
+    "Vitacura"
+   ]
+  },
+  {
+   "CodigoRegion": 15,
+   "region": "Arica y Parinacota",
+   "comuna": [
+    "Camarones",
+    "General Lagos"
+   ]
+  }
+ ],
+ "diferencias": {
+  "atenciones": {
+   "dias": 2377,
+   "iguales_a_covid": 2266,
+   "desde": "2020-02-11",
+   "hasta": "2020-04-02"
+  },
+  "hospitalizaciones": {
+   "dias": 222,
+   "casos": 403,
+   "años": [
+    2020
+   ]
+  }
+ },
+ "alertas": {
+  "dias_identicos": {
+   "dias": 507,
+   "atenciones": 37097
+  },
+  "valores_extremos": {
+   "dias": 54,
+   "mayor": {
+    "nombre": "Hospital de Mulchén",
+    "fecha": "2022-06-18",
+    "atenciones": 5643,
+    "mediana": 194
+   }
+  },
+  "codigos_2019": {
+   "codigos": 95,
+   "informados_como_sapu": 94,
+   "codigo_de_cesfam": 86,
+   "cambios": [
+    {
+     "antes": "CESFAM",
+     "despues": "SAPU",
+     "pares": 52,
+     "nombre_posterior": "SAPU Dr. Francisco Boris Soler",
+     "comuna": "Melipilla",
+     "diario_2019": 117,
+     "diario_2020": 122
+    },
+    {
+     "antes": "CESFAM",
+     "despues": "SUR",
+     "pares": 27,
+     "nombre_posterior": "SUR Las Cabras",
+     "comuna": "Las Cabras",
+     "diario_2019": 74,
+     "diario_2020": 71
+    },
+    {
+     "antes": "CESFAM",
+     "despues": "SAR",
+     "pares": 8,
+     "nombre_posterior": "SAR Bicentenario",
+     "comuna": "Renca",
+     "diario_2019": 103,
+     "diario_2020": 99
+    },
+    {
+     "antes": "SAPU",
+     "despues": "SAPU",
+     "pares": 7,
+     "nombre_posterior": "SAPU Dr. Fernando Monckeberg",
+     "comuna": "Peñaflor",
+     "diario_2019": 128,
+     "diario_2020": 111
+    },
+    {
+     "antes": "Posta",
+     "despues": "SUR",
+     "pares": 1,
+     "nombre_posterior": "SUR Chacao",
+     "comuna": "Ancud",
+     "diario_2019": 6,
+     "diario_2020": 7
+    },
+    {
+     "antes": "SAPU",
+     "despues": "SAR",
+     "pares": 1,
+     "nombre_posterior": "SAR Boca Sur",
+     "comuna": "San Pedro de la Paz",
+     "diario_2019": 111,
+     "diario_2020": 111
+    }
+   ],
+   "volumen_similar": 77,
+   "pares_hacia_sur": 28
+  }
+ },
+ "por_mes": [
+  {
+   "mes": "2019-01",
+   "atenciones": 1343888,
+   "codigos": 467,
+   "pct_en_cero": 0.76,
+   "pct_sin_registro": 1.02
+  },
+  {
+   "mes": "2019-02",
+   "atenciones": 1179337,
+   "codigos": 467,
+   "pct_en_cero": 0.44,
+   "pct_sin_registro": 1.27
+  },
+  {
+   "mes": "2019-03",
+   "atenciones": 1551252,
+   "codigos": 469,
+   "pct_en_cero": 0.52,
+   "pct_sin_registro": 0.9
+  },
+  {
+   "mes": "2019-04",
+   "atenciones": 1577668,
+   "codigos": 469,
+   "pct_en_cero": 0.38,
+   "pct_sin_registro": 1.34
+  },
+  {
+   "mes": "2019-05",
+   "atenciones": 1713551,
+   "codigos": 468,
+   "pct_en_cero": 0.6,
+   "pct_sin_registro": 1.89
+  },
+  {
+   "mes": "2019-06",
+   "atenciones": 1625709,
+   "codigos": 471,
+   "pct_en_cero": 0.52,
+   "pct_sin_registro": 1.57
+  },
+  {
+   "mes": "2019-07",
+   "atenciones": 1468411,
+   "codigos": 469,
+   "pct_en_cero": 0.5,
+   "pct_sin_registro": 1.26
+  },
+  {
+   "mes": "2019-08",
+   "atenciones": 1608414,
+   "codigos": 467,
+   "pct_en_cero": 0.55,
+   "pct_sin_registro": 1.78
+  },
+  {
+   "mes": "2019-09",
+   "atenciones": 1617650,
+   "codigos": 468,
+   "pct_en_cero": 0.53,
+   "pct_sin_registro": 1.18
+  },
+  {
+   "mes": "2019-10",
+   "atenciones": 1485983,
+   "codigos": 468,
+   "pct_en_cero": 1.36,
+   "pct_sin_registro": 1.13
+  },
+  {
+   "mes": "2019-11",
+   "atenciones": 1297302,
+   "codigos": 466,
+   "pct_en_cero": 0.77,
+   "pct_sin_registro": 1.54
+  },
+  {
+   "mes": "2019-12",
+   "atenciones": 1367513,
+   "codigos": 466,
+   "pct_en_cero": 0.86,
+   "pct_sin_registro": 3.01
+  },
+  {
+   "mes": "2020-01",
+   "atenciones": 1411529,
+   "codigos": 488,
+   "pct_en_cero": 0.67,
+   "pct_sin_registro": 2.31
+  },
+  {
+   "mes": "2020-02",
+   "atenciones": 1267799,
+   "codigos": 484,
+   "pct_en_cero": 0.66,
+   "pct_sin_registro": 1.91
+  },
+  {
+   "mes": "2020-03",
+   "atenciones": 1170407,
+   "codigos": 488,
+   "pct_en_cero": 0.54,
+   "pct_sin_registro": 2.05
+  },
+  {
+   "mes": "2020-04",
+   "atenciones": 649278,
+   "codigos": 504,
+   "pct_en_cero": 0.63,
+   "pct_sin_registro": 2.84
+  },
+  {
+   "mes": "2020-05",
+   "atenciones": 732068,
+   "codigos": 554,
+   "pct_en_cero": 1.06,
+   "pct_sin_registro": 6.25
+  },
+  {
+   "mes": "2020-06",
+   "atenciones": 634724,
+   "codigos": 550,
+   "pct_en_cero": 2.35,
+   "pct_sin_registro": 4.5
+  },
+  {
+   "mes": "2020-07",
+   "atenciones": 727742,
+   "codigos": 563,
+   "pct_en_cero": 2.16,
+   "pct_sin_registro": 2.55
+  },
+  {
+   "mes": "2020-08",
+   "atenciones": 788516,
+   "codigos": 562,
+   "pct_en_cero": 2.41,
+   "pct_sin_registro": 2.59
+  },
+  {
+   "mes": "2020-09",
+   "atenciones": 885901,
+   "codigos": 571,
+   "pct_en_cero": 2.68,
+   "pct_sin_registro": 2.46
+  },
+  {
+   "mes": "2020-10",
+   "atenciones": 983669,
+   "codigos": 575,
+   "pct_en_cero": 2.7,
+   "pct_sin_registro": 2.62
+  },
+  {
+   "mes": "2020-11",
+   "atenciones": 1051705,
+   "codigos": 591,
+   "pct_en_cero": 3.1,
+   "pct_sin_registro": 1.88
+  },
+  {
+   "mes": "2020-12",
+   "atenciones": 1079158,
+   "codigos": 599,
+   "pct_en_cero": 3.15,
+   "pct_sin_registro": 1.12
+  },
+  {
+   "mes": "2021-01",
+   "atenciones": 1111347,
+   "codigos": 604,
+   "pct_en_cero": 3.8,
+   "pct_sin_registro": 1.17
+  },
+  {
+   "mes": "2021-02",
+   "atenciones": 1000268,
+   "codigos": 604,
+   "pct_en_cero": 3.54,
+   "pct_sin_registro": 1.86
+  },
+  {
+   "mes": "2021-03",
+   "atenciones": 1167162,
+   "codigos": 617,
+   "pct_en_cero": 3.86,
+   "pct_sin_registro": 1.56
+  },
+  {
+   "mes": "2021-04",
+   "atenciones": 1022810,
+   "codigos": 614,
+   "pct_en_cero": 3.46,
+   "pct_sin_registro": 2.58
+  },
+  {
+   "mes": "2021-05",
+   "atenciones": 1069310,
+   "codigos": 612,
+   "pct_en_cero": 3.76,
+   "pct_sin_registro": 2.75
+  },
+  {
+   "mes": "2021-06",
+   "atenciones": 1070799,
+   "codigos": 612,
+   "pct_en_cero": 3.67,
+   "pct_sin_registro": 3.89
+  },
+  {
+   "mes": "2021-07",
+   "atenciones": 1057442,
+   "codigos": 619,
+   "pct_en_cero": 3.53,
+   "pct_sin_registro": 2.97
+  },
+  {
+   "mes": "2021-08",
+   "atenciones": 1148337,
+   "codigos": 618,
+   "pct_en_cero": 3.57,
+   "pct_sin_registro": 2.34
+  },
+  {
+   "mes": "2021-09",
+   "atenciones": 1170588,
+   "codigos": 621,
+   "pct_en_cero": 3.61,
+   "pct_sin_registro": 2.22
+  },
+  {
+   "mes": "2021-10",
+   "atenciones": 1314852,
+   "codigos": 617,
+   "pct_en_cero": 3.57,
+   "pct_sin_registro": 2.38
+  },
+  {
+   "mes": "2021-11",
+   "atenciones": 1388534,
+   "codigos": 618,
+   "pct_en_cero": 3.42,
+   "pct_sin_registro": 1.87
+  },
+  {
+   "mes": "2021-12",
+   "atenciones": 1330145,
+   "codigos": 619,
+   "pct_en_cero": 3.64,
+   "pct_sin_registro": 1.37
+  },
+  {
+   "mes": "2022-01",
+   "atenciones": 1614674,
+   "codigos": 622,
+   "pct_en_cero": 3.6,
+   "pct_sin_registro": 1.43
+  },
+  {
+   "mes": "2022-02",
+   "atenciones": 1485284,
+   "codigos": 625,
+   "pct_en_cero": 3.38,
+   "pct_sin_registro": 2.36
+  },
+  {
+   "mes": "2022-03",
+   "atenciones": 1622476,
+   "codigos": 621,
+   "pct_en_cero": 3.65,
+   "pct_sin_registro": 2.5
+  },
+  {
+   "mes": "2022-04",
+   "atenciones": 1470595,
+   "codigos": 617,
+   "pct_en_cero": 3.73,
+   "pct_sin_registro": 1.32
+  },
+  {
+   "mes": "2022-05",
+   "atenciones": 1711558,
+   "codigos": 621,
+   "pct_en_cero": 3.47,
+   "pct_sin_registro": 1.64
+  },
+  {
+   "mes": "2022-06",
+   "atenciones": 1666414,
+   "codigos": 620,
+   "pct_en_cero": 3.59,
+   "pct_sin_registro": 1.48
+  },
+  {
+   "mes": "2022-07",
+   "atenciones": 1360233,
+   "codigos": 620,
+   "pct_en_cero": 3.73,
+   "pct_sin_registro": 1.51
+  },
+  {
+   "mes": "2022-08",
+   "atenciones": 1720868,
+   "codigos": 621,
+   "pct_en_cero": 3.41,
+   "pct_sin_registro": 1.76
+  },
+  {
+   "mes": "2022-09",
+   "atenciones": 1569390,
+   "codigos": 620,
+   "pct_en_cero": 3.65,
+   "pct_sin_registro": 1.6
+  },
+  {
+   "mes": "2022-10",
+   "atenciones": 1841425,
+   "codigos": 623,
+   "pct_en_cero": 3.98,
+   "pct_sin_registro": 1.73
+  },
+  {
+   "mes": "2022-11",
+   "atenciones": 1859310,
+   "codigos": 622,
+   "pct_en_cero": 3.97,
+   "pct_sin_registro": 1.67
+  },
+  {
+   "mes": "2022-12",
+   "atenciones": 1569005,
+   "codigos": 620,
+   "pct_en_cero": 4.36,
+   "pct_sin_registro": 1.39
+  },
+  {
+   "mes": "2023-01",
+   "atenciones": 1441292,
+   "codigos": 632,
+   "pct_en_cero": 4.0,
+   "pct_sin_registro": 2.35
+  },
+  {
+   "mes": "2023-02",
+   "atenciones": 1263441,
+   "codigos": 629,
+   "pct_en_cero": 3.44,
+   "pct_sin_registro": 2.32
+  },
+  {
+   "mes": "2023-03",
+   "atenciones": 1745124,
+   "codigos": 628,
+   "pct_en_cero": 3.25,
+   "pct_sin_registro": 2.32
+  },
+  {
+   "mes": "2023-04",
+   "atenciones": 1708349,
+   "codigos": 624,
+   "pct_en_cero": 3.2,
+   "pct_sin_registro": 2.63
+  },
+  {
+   "mes": "2023-05",
+   "atenciones": 1926889,
+   "codigos": 622,
+   "pct_en_cero": 3.0,
+   "pct_sin_registro": 2.15
+  },
+  {
+   "mes": "2023-06",
+   "atenciones": 1470761,
+   "codigos": 622,
+   "pct_en_cero": 3.38,
+   "pct_sin_registro": 1.7
+  },
+  {
+   "mes": "2023-07",
+   "atenciones": 1311742,
+   "codigos": 617,
+   "pct_en_cero": 3.07,
+   "pct_sin_registro": 1.62
+  },
+  {
+   "mes": "2023-08",
+   "atenciones": 1578080,
+   "codigos": 614,
+   "pct_en_cero": 2.91,
+   "pct_sin_registro": 1.92
+  },
+  {
+   "mes": "2023-09",
+   "atenciones": 1631742,
+   "codigos": 613,
+   "pct_en_cero": 2.92,
+   "pct_sin_registro": 1.89
+  },
+  {
+   "mes": "2023-10",
+   "atenciones": 1828230,
+   "codigos": 613,
+   "pct_en_cero": 3.04,
+   "pct_sin_registro": 1.74
+  },
+  {
+   "mes": "2023-11",
+   "atenciones": 1696447,
+   "codigos": 618,
+   "pct_en_cero": 3.17,
+   "pct_sin_registro": 1.53
+  },
+  {
+   "mes": "2023-12",
+   "atenciones": 1592130,
+   "codigos": 614,
+   "pct_en_cero": 3.5,
+   "pct_sin_registro": 1.49
+  },
+  {
+   "mes": "2024-01",
+   "atenciones": 1492040,
+   "codigos": 626,
+   "pct_en_cero": 3.57,
+   "pct_sin_registro": 1.77
+  },
+  {
+   "mes": "2024-02",
+   "atenciones": 1372043,
+   "codigos": 621,
+   "pct_en_cero": 3.16,
+   "pct_sin_registro": 1.76
+  },
+  {
+   "mes": "2024-03",
+   "atenciones": 1662125,
+   "codigos": 622,
+   "pct_en_cero": 3.39,
+   "pct_sin_registro": 1.95
+  },
+  {
+   "mes": "2024-04",
+   "atenciones": 1708156,
+   "codigos": 618,
+   "pct_en_cero": 3.21,
+   "pct_sin_registro": 2.64
+  },
+  {
+   "mes": "2024-05",
+   "atenciones": 1853404,
+   "codigos": 616,
+   "pct_en_cero": 3.21,
+   "pct_sin_registro": 2.56
+  },
+  {
+   "mes": "2024-06",
+   "atenciones": 1371574,
+   "codigos": 618,
+   "pct_en_cero": 3.14,
+   "pct_sin_registro": 2.42
+  },
+  {
+   "mes": "2024-07",
+   "atenciones": 1451715,
+   "codigos": 622,
+   "pct_en_cero": 2.99,
+   "pct_sin_registro": 1.93
+  },
+  {
+   "mes": "2024-08",
+   "atenciones": 1670436,
+   "codigos": 623,
+   "pct_en_cero": 3.26,
+   "pct_sin_registro": 1.77
+  },
+  {
+   "mes": "2024-09",
+   "atenciones": 1719509,
+   "codigos": 623,
+   "pct_en_cero": 3.43,
+   "pct_sin_registro": 1.34
+  },
+  {
+   "mes": "2024-10",
+   "atenciones": 1793495,
+   "codigos": 621,
+   "pct_en_cero": 3.24,
+   "pct_sin_registro": 1.55
+  },
+  {
+   "mes": "2024-11",
+   "atenciones": 1722891,
+   "codigos": 622,
+   "pct_en_cero": 3.63,
+   "pct_sin_registro": 1.55
+  },
+  {
+   "mes": "2024-12",
+   "atenciones": 1618660,
+   "codigos": 624,
+   "pct_en_cero": 3.87,
+   "pct_sin_registro": 1.27
+  },
+  {
+   "mes": "2025-01",
+   "atenciones": 1438699,
+   "codigos": 631,
+   "pct_en_cero": 3.49,
+   "pct_sin_registro": 1.17
+  },
+  {
+   "mes": "2025-02",
+   "atenciones": 1248256,
+   "codigos": 632,
+   "pct_en_cero": 3.32,
+   "pct_sin_registro": 1.71
+  },
+  {
+   "mes": "2025-03",
+   "atenciones": 1646078,
+   "codigos": 636,
+   "pct_en_cero": 3.38,
+   "pct_sin_registro": 2.13
+  },
+  {
+   "mes": "2025-04",
+   "atenciones": 1644455,
+   "codigos": 629,
+   "pct_en_cero": 3.25,
+   "pct_sin_registro": 1.66
+  },
+  {
+   "mes": "2025-05",
+   "atenciones": 1712857,
+   "codigos": 629,
+   "pct_en_cero": 3.36,
+   "pct_sin_registro": 2.0
+  },
+  {
+   "mes": "2025-06",
+   "atenciones": 1518467,
+   "codigos": 631,
+   "pct_en_cero": 3.3,
+   "pct_sin_registro": 2.33
+  },
+  {
+   "mes": "2025-07",
+   "atenciones": 1525829,
+   "codigos": 629,
+   "pct_en_cero": 3.29,
+   "pct_sin_registro": 2.11
+  },
+  {
+   "mes": "2025-08",
+   "atenciones": 1696469,
+   "codigos": 628,
+   "pct_en_cero": 3.07,
+   "pct_sin_registro": 2.0
+  },
+  {
+   "mes": "2025-09",
+   "atenciones": 1683141,
+   "codigos": 632,
+   "pct_en_cero": 3.02,
+   "pct_sin_registro": 2.32
+  },
+  {
+   "mes": "2025-10",
+   "atenciones": 1810287,
+   "codigos": 635,
+   "pct_en_cero": 3.2,
+   "pct_sin_registro": 2.0
+  },
+  {
+   "mes": "2025-11",
+   "atenciones": 1740873,
+   "codigos": 634,
+   "pct_en_cero": 3.69,
+   "pct_sin_registro": 2.02
+  },
+  {
+   "mes": "2025-12",
+   "atenciones": 1513446,
+   "codigos": 631,
+   "pct_en_cero": 3.72,
+   "pct_sin_registro": 3.73
+  }
+ ],
+ "por_tipo": [
+  {
+   "año": 2019,
+   "tipo": "HOSPITAL",
+   "codigos": 162,
+   "dias": 58254,
+   "dias_en_cero": 337
+  },
+  {
+   "año": 2019,
+   "tipo": "SAPU",
+   "codigos": 269,
+   "dias": 94289,
+   "dias_en_cero": 743
+  },
+  {
+   "año": 2019,
+   "tipo": "SAR",
+   "codigos": 44,
+   "dias": 15643,
+   "dias_en_cero": 33
+  },
+  {
+   "año": 2020,
+   "tipo": "CEAR",
+   "codigos": 11,
+   "dias": 2549,
+   "dias_en_cero": 327
+  },
+  {
+   "año": 2020,
+   "tipo": "HOSPITAL",
+   "codigos": 180,
+   "dias": 62574,
+   "dias_en_cero": 174
+  },
+  {
+   "año": 2020,
+   "tipo": "SAPU",
+   "codigos": 234,
+   "dias": 80721,
+   "dias_en_cero": 326
+  },
+  {
+   "año": 2020,
+   "tipo": "SAR",
+   "codigos": 68,
+   "dias": 23658,
+   "dias_en_cero": 36
+  },
+  {
+   "año": 2020,
+   "tipo": "SUR",
+   "codigos": 114,
+   "dias": 25039,
+   "dias_en_cero": 2976
+  },
+  {
+   "año": 2021,
+   "tipo": "CEAR",
+   "codigos": 10,
+   "dias": 3266,
+   "dias_en_cero": 410
+  },
+  {
+   "año": 2021,
+   "tipo": "HOSPITAL",
+   "codigos": 182,
+   "dias": 65488,
+   "dias_en_cero": 170
+  },
+  {
+   "año": 2021,
+   "tipo": "SAPU",
+   "codigos": 232,
+   "dias": 80270,
+   "dias_en_cero": 436
+  },
+  {
+   "año": 2021,
+   "tipo": "SAR",
+   "codigos": 83,
+   "dias": 28975,
+   "dias_en_cero": 57
+  },
+  {
+   "año": 2021,
+   "tipo": "SUR",
+   "codigos": 128,
+   "dias": 42407,
+   "dias_en_cero": 7090
+  },
+  {
+   "año": 2022,
+   "tipo": "CEAR",
+   "codigos": 9,
+   "dias": 2684,
+   "dias_en_cero": 520
+  },
+  {
+   "año": 2022,
+   "tipo": "HOSPITAL",
+   "codigos": 182,
+   "dias": 66042,
+   "dias_en_cero": 156
+  },
+  {
+   "año": 2022,
+   "tipo": "SAPU",
+   "codigos": 231,
+   "dias": 80221,
+   "dias_en_cero": 522
+  },
+  {
+   "año": 2022,
+   "tipo": "SAR",
+   "codigos": 84,
+   "dias": 30518,
+   "dias_en_cero": 33
+  },
+  {
+   "año": 2022,
+   "tipo": "SUR",
+   "codigos": 132,
+   "dias": 43693,
+   "dias_en_cero": 7194
+  },
+  {
+   "año": 2023,
+   "tipo": "CEAR",
+   "codigos": 8,
+   "dias": 1399,
+   "dias_en_cero": 528
+  },
+  {
+   "año": 2023,
+   "tipo": "HOSPITAL",
+   "codigos": 182,
+   "dias": 65586,
+   "dias_en_cero": 159
+  },
+  {
+   "año": 2023,
+   "tipo": "SAPU",
+   "codigos": 232,
+   "dias": 79486,
+   "dias_en_cero": 362
+  },
+  {
+   "año": 2023,
+   "tipo": "SAR",
+   "codigos": 89,
+   "dias": 32154,
+   "dias_en_cero": 109
+  },
+  {
+   "año": 2023,
+   "tipo": "SUR",
+   "codigos": 130,
+   "dias": 43848,
+   "dias_en_cero": 6196
+  },
+  {
+   "año": 2024,
+   "tipo": "CEAR",
+   "codigos": 3,
+   "dias": 226,
+   "dias_en_cero": 145
+  },
+  {
+   "año": 2024,
+   "tipo": "HOSPITAL",
+   "codigos": 182,
+   "dias": 66082,
+   "dias_en_cero": 138
+  },
+  {
+   "año": 2024,
+   "tipo": "SAPU",
+   "codigos": 228,
+   "dias": 78705,
+   "dias_en_cero": 522
+  },
+  {
+   "año": 2024,
+   "tipo": "SAR",
+   "codigos": 95,
+   "dias": 33830,
+   "dias_en_cero": 70
+  },
+  {
+   "año": 2024,
+   "tipo": "SUR",
+   "codigos": 132,
+   "dias": 45487,
+   "dias_en_cero": 6765
+  },
+  {
+   "año": 2025,
+   "tipo": "CEAR",
+   "codigos": 1,
+   "dias": 5,
+   "dias_en_cero": 5
+  },
+  {
+   "año": 2025,
+   "tipo": "HOSPITAL",
+   "codigos": 182,
+   "dias": 65627,
+   "dias_en_cero": 202
+  },
+  {
+   "año": 2025,
+   "tipo": "SAPU",
+   "codigos": 230,
+   "dias": 78855,
+   "dias_en_cero": 645
+  },
+  {
+   "año": 2025,
+   "tipo": "SAR",
+   "codigos": 96,
+   "dias": 34400,
+   "dias_en_cero": 110
+  },
+  {
+   "año": 2025,
+   "tipo": "SUR",
+   "codigos": 141,
+   "dias": 47063,
+   "dias_en_cero": 6749
+  }
+ ],
+ "filas_bdc": 31718651,
+ "filas_bdo": 25410114,
+ "construccion": {
+  "por_año": [
+   {
+    "año": 2019,
+    "columnas": 15,
+    "filas": 4550877,
+    "sin_comuna": 4550877,
+    "copias": 9855
+   },
+   {
+    "año": 2020,
+    "columnas": 15,
+    "filas": 6446646,
+    "sin_comuna": 6446646,
+    "copias": 0
+   },
+   {
+    "año": 2021,
+    "columnas": 15,
+    "filas": 8816240,
+    "sin_comuna": 8816240,
+    "copias": 0
+   },
+   {
+    "año": 2022,
+    "columnas": 15,
+    "filas": 8926307,
+    "sin_comuna": 8926307,
+    "copias": 0
+   },
+   {
+    "año": 2023,
+    "columnas": 21,
+    "filas": 8899080,
+    "sin_comuna": 0,
+    "copias": 40
+   },
+   {
+    "año": 2024,
+    "columnas": 21,
+    "filas": 8973229,
+    "sin_comuna": 7720,
+    "copias": 29
+   },
+   {
+    "año": 2025,
+    "columnas": 21,
+    "filas": 9047386,
+    "sin_comuna": 240,
+    "copias": 0
+   }
+  ],
+  "contraste": {
+   "codigos": 663,
+   "atenciones_sin_contraste": 2945989
+  },
+  "vias": {
+   "manual": {
+    "codigos": 3,
+    "filas": 29565,
+    "filas_sin_comuna": 29565
+   },
+   "antiguo": {
+    "codigos": 758,
+    "filas": 54292244,
+    "filas_sin_comuna": 28451745
+   },
+   "vigente": {
+    "codigos": 44,
+    "filas": 1337956,
+    "filas_sin_comuna": 266720
+   }
+  },
+  "nunca_con_comuna": {
+   "codigos": 140,
+   "filas": 1352132
+  },
+  "discrepan_con_catalogo": [
+   "05-826",
+   "10-120",
+   "13-807",
+   "15-948"
+  ]
+ }
+}

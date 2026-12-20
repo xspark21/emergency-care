@@ -1,53 +1,42 @@
 import csv
-import polars as pl
 from pathlib import Path
-from src.config import RAW_DIR, FIXED_DIR, CSV_SCHEMA
+
+import polars as pl
+
+from src.config import CSV_SCHEMA, PARQUET_DIR, RAW_DIR
 
 
-def fix_encoding(force: bool = False) -> None:
-    # Los CSV del DEIS vienen en latin-1. Se reescriben en UTF-8 reparando
-    # líneas mal formadas con el módulo csv estándar de Python.
-    FIXED_DIR.mkdir(parents=True, exist_ok=True)
-    files = sorted(RAW_DIR.glob("*.csv"))
-    if not files:
+def convertir(origen: Path, destino: Path) -> None:
+    # Los CSV del DEIS vienen en latin-1 y con líneas mal formadas que polars no lee
+    # y el módulo csv sí, por lo que se pasa antes por una copia en UTF-8.
+    utf8, tmp = destino.with_suffix(".utf8"), destino.with_suffix(".tmp")
+    try:
+        with (
+            open(origen, encoding="iso-8859-1") as entrada,
+            open(utf8, "w", encoding="utf-8", newline="") as salida,
+        ):
+            csv.writer(salida, delimiter=";").writerows(csv.reader(entrada, delimiter=";"))
+        pl.scan_csv(utf8, separator=";", schema_overrides=CSV_SCHEMA, infer_schema_length=0).sink_parquet(tmp)
+        tmp.replace(destino)
+    finally:
+        utf8.unlink(missing_ok=True)
+        tmp.unlink(missing_ok=True)
+
+
+def a_parquet() -> None:
+    PARQUET_DIR.mkdir(parents=True, exist_ok=True)
+    archivos = sorted(RAW_DIR.glob("*.csv"))
+    if not archivos:
         raise FileNotFoundError(f"no hay CSV en {RAW_DIR}")
 
-    for src in files:
-        dst = FIXED_DIR / src.name
-        if not force and dst.exists():
-            print(f"  [skip] {src.name}")
+    for origen in archivos:
+        destino = PARQUET_DIR / f"{origen.stem}.parquet"
+        if destino.exists() and destino.stat().st_mtime >= origen.stat().st_mtime:
+            print(f"  [skip] {origen.name}")
             continue
-        print(f"  {src.name}")
-        with (
-            open(src, "r", encoding="iso-8859-1") as fin,
-            open(dst, "w", encoding="utf-8", newline="") as fout,
-        ):
-            reader = csv.reader(fin, delimiter=";", quotechar='"')
-            writer = csv.writer(fout, delimiter=";", quotechar='"',
-                                quoting=csv.QUOTE_MINIMAL)
-            for row in reader:
-                writer.writerow(row)
+        print(f"  {origen.name}")
+        convertir(origen, destino)
 
 
-def scan(fixed_dir: Path = FIXED_DIR) -> pl.LazyFrame:
-    # 2019-2022 tienen 15 columnas, 2023+ tienen 21.
-    # diagonal_concat rellena con null las columnas ausentes en los años anteriores.
-    files = sorted(fixed_dir.glob("*.csv"))
-    if not files:
-        raise FileNotFoundError(f"no hay CSV en {fixed_dir} — ejecuta fix_encoding primero")
-
-    return pl.concat(
-        [
-            pl.scan_csv(
-                f,
-                separator=";",
-                encoding="utf8",
-                schema_overrides=CSV_SCHEMA,
-                infer_schema_length=10_000,
-                truncate_ragged_lines=False,
-            )
-            for f in files
-        ],
-        how="diagonal",
-        rechunk=False,
-    )
+def scan_year(path: Path) -> pl.LazyFrame:
+    return pl.scan_parquet(path).select(list(CSV_SCHEMA))

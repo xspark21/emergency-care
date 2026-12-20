@@ -1,36 +1,53 @@
-# Makefile — emergency_care
-BOLD  := \033[1m
-RESET := \033[0m
+DATOS   := $(addprefix data/final/,fdb.parquet bdc.parquet bdo.parquet establecimientos.parquet codigos_origen.parquet)
+RESUMEN := resultados/resumen.json resultados/resumen.md
+CATALOGO := data/reference/Base\ de\ Establecimientos\ 2025.xlsx
+COMUNAS  := data/reference/Maestro\ de\ comunas,\ provincias\ y\ regiones\ con\ su\ respectivo\ código.csv
 
-.PHONY: help build validate cie11 all clean
+.DEFAULT_GOAL := ayuda
+.PHONY: ayuda instalar origen datos validar alertas resumen informe test lint formato todo limpiar
 
-help:
-	@printf "\n$(BOLD):: emergency_care$(RESET)\n\n"
-	@printf "  build      construye urgencias_deis_YYYY_YYYY.parquet\n"
-	@printf "  validate   verifica integridad de la base\n"
-	@printf "  cie11      copia la base al submodulo y ejecuta el pipeline CIE-11\n"
-	@printf "  all        build + validate + cie11\n"
-	@printf "  clean      elimina archivos generados\n"
-	@printf "\n"
+ayuda:
+	@grep -hE '^[a-z]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  %-10s %s\n", $$1, $$2}'
 
-build:
-	@printf "\n:: emergency_care — build\n"
-	@uv run build.py
+instalar:  ## dependencias y submódulo
+	git submodule update --init
+	uv sync
 
-validate:
-	@printf "\n:: emergency_care — validate\n"
-	@uv run scripts/validate.py
+origen:  ## compara los archivos con sus huellas
+	sha256sum -c resultados/origen.sha256
 
-cie11:
-	@printf "\n:: copiando base a deis-cie11\n"
-	@cp data/final/urgencias_deis_*.parquet deis-cie11/data/raw/urgencias_deis_2019_2025.parquet
-	@printf "\n:: deis-cie11 — build\n"
-	@cd deis-cie11 && uv run python src/ingestion/master.py
-	@cd deis-cie11 && uv run python src/ingestion/resolver.py
-	@cd deis-cie11 && uv run python src/ingestion/curator.py
+datos: $(DATOS)  ## construye las bases
+resumen: $(RESUMEN)  ## cifras del informe
+informe: docs/informe.pdf  ## compila el PDF
 
-all: build validate cie11
+validar: $(DATOS)  ## compara las bases con los CSV
+	uv run python -m scripts.validar
 
-clean:
-	@printf "\n:: limpiando archivos generados\n"
-	@rm -rf data/utf8_fixed data/final data/reference/*.parquet
+alertas: $(DATOS)  ## lista los casos por revisar
+	uv run python -m scripts.alertas
+
+test:  ## pruebas
+	uv run pytest -q
+
+lint:  ## revisa estilo
+	uv run ruff check .
+	uv run ruff format --check .
+
+formato:  ## corrige estilo
+	uv run ruff check --fix .
+	uv run ruff format .
+
+todo: lint test datos validar resumen informe  ## lint, pruebas, bases, validación, resumen e informe
+
+limpiar:  ## borra lo generado
+	rm -rf data/parquet
+	rm -f $(DATOS) data/final/alertas_*.csv
+
+$(DATOS) &: build.py $(wildcard src/*.py data/raw/*.csv) deis-cie11/causas.csv $(CATALOGO) $(COMUNAS)
+	uv run build.py
+
+$(RESUMEN) &: scripts/resumen.py scripts/alertas.py $(DATOS)
+	uv run python -m scripts.resumen
+
+docs/informe.pdf: docs/informe.typ resultados/resumen.json
+	typst compile --root . docs/informe.typ $@

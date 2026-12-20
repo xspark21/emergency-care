@@ -1,74 +1,50 @@
-import sys
-from pathlib import Path
-sys.path.insert(0, str(Path(__file__).parent))
+import shutil
 
 import polars as pl
 
-from src.config   import FIXED_DIR, FINAL_DIR, MASTER_PARQUET
-from src.io       import fix_encoding, scan
-from src.clean    import clean
-from src.catalog  import geo_from_csv, nombres_from_csv, nombres_from_deis, save
-from src.deis     import load_establecimientos, geo_from_deis
-from src.locality import fill_geo, geo_report
-from src.no_register  import geo as no_register_geo, nombres as no_register_nombres
+from src import causas, establecimientos
+from src.bases import base_clinica, base_operacional, codigos_origen, procesar_year
+from src.config import BDC, BDO, CODIGOS_ORIGEN, ESTABLECIMIENTOS, FDB, FINAL_DIR, PARQUET_DIR
+from src.io import a_parquet
 
 
 def main() -> None:
-    print("\n:: encoding")
-    fix_encoding()
+    print("\n:: conversión a parquet")
+    a_parquet()
 
-    print("\n:: carga")
-    lf = scan(FIXED_DIR)
-    print(f"  {len(lf.collect_schema().names())} columnas")
+    print("\n:: referencias")
+    est = establecimientos.load()
+    mapa = establecimientos.mapa_ids(est)
+    etiquetas = causas.load()
 
-    print("\n:: limpieza")
-    lf = clean(lf)
-
-    print("\n:: fechas")
-    lf = lf.with_columns(
-        pl.col("fecha").str.to_date(format="%d/%m/%Y", strict=False)
-    )
-
-    print("\n:: catalogos csv")
-    cat_geo     = geo_from_csv(lf)
-    cat_nombres = nombres_from_csv(lf)
-    save(cat_geo, cat_nombres)
-
-    print("\n:: catalogos deis")
-    df_est   = load_establecimientos()
-    geo_deis = geo_from_deis(df_est)
-
-    print("\n:: recuperacion geografica")
-    lf = fill_geo(lf, cat_geo, geo_deis, no_register_geo())
-
-    # Enriquece NEstablecimiento con nombres del Excel DEIS y tabla de verificados.
-    # Los CSV 2019-2022 no incluían NEstablecimiento para todos los registros.
-    cat_nombres_ext = pl.concat(
-        [nombres_from_deis(df_est), no_register_nombres()],
-        how="diagonal",
-    ).unique(subset=["IdEstablecimiento"], keep="first")
-
-    lf = (
-        lf
-        .join(
-            cat_nombres_ext.rename({"NEstablecimiento": "_nombre_ext"}).lazy(),
-            on="IdEstablecimiento", how="left",
-        )
-        .with_columns(
-            pl.col("NEstablecimiento").fill_null(pl.col("_nombre_ext"))
-        )
-        .drop("_nombre_ext")
-    )
-
-    print("\n:: exportando")
+    print("\n:: lectura por año")
     FINAL_DIR.mkdir(parents=True, exist_ok=True)
-    lf.sink_parquet(MASTER_PARQUET)
-    print(f"  -> {MASTER_PARQUET}")
+    tmp = FINAL_DIR / "_tmp"
+    tmp.mkdir(exist_ok=True)
+    try:
+        partes, origen = [], []
+        for archivo in sorted(PARQUET_DIR.glob("AtencionesUrgencia*.parquet")):
+            parte = tmp / archivo.name
+            # Un año a la vez para no cargar los ~55M de registros en memoria.
+            procesar_year(archivo, est, mapa, etiquetas).write_parquet(parte)
+            partes.append(parte)
+            origen.append(codigos_origen(archivo, mapa))
+        pl.scan_parquet(partes).sink_parquet(FDB)
+        pl.concat(origen).write_parquet(CODIGOS_ORIGEN)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
-    print("\n:: nulos residuales")
-    geo_report(pl.scan_parquet(MASTER_PARQUET))
-
-    print("\n:: pipeline completado\n")
+    print("\n:: salidas")
+    lf = pl.scan_parquet(FDB)
+    base_clinica(lf).sink_parquet(BDC)
+    base_operacional(lf).sink_parquet(BDO)
+    usados = lf.select("IdEstablecimiento").unique().collect()
+    est.join(usados, on="IdEstablecimiento", how="semi").sort("IdEstablecimiento").write_parquet(
+        ESTABLECIMIENTOS
+    )
+    for salida in (FDB, BDC, BDO, ESTABLECIMIENTOS, CODIGOS_ORIGEN):
+        filas = pl.scan_parquet(salida).select(pl.len()).collect().item()
+        print(f"  {salida.name:<26} {filas:>12,} filas  {salida.stat().st_size / 1e6:>7.1f} MB")
 
 
 if __name__ == "__main__":
