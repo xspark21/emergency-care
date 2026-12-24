@@ -1,15 +1,17 @@
 import os
 from datetime import date
+from io import BytesIO
 from itertools import chain
+from urllib.error import URLError
 
 import polars as pl
 import pytest
 
-from scripts import alertas
+from scripts import alertas, descargar
 from src import causas, io
 from src.bases import base_clinica, base_operacional, codigos_origen, procesar_year
 from src.config import CONTEOS, CSV_SCHEMA, EXCEPCIONES_ID, SECCIONES
-from src.establecimientos import mapa_ids
+from src.establecimientos import completar, mapa_ids
 
 
 @pytest.fixture
@@ -96,6 +98,37 @@ def test_codigo_antiguo_con_dos_destinos_falla(est):
     doble = est.with_columns(pl.lit("13-823").alias("IdAntiguo"))
     with pytest.raises(ValueError, match="más de un destino"):
         mapa_ids(doble)
+
+
+def test_completar_agrega_los_que_faltan_y_conserva_los_demas():
+    def catalogo(*filas):
+        columnas = ["IdEstablecimiento", "TipoEstablecimiento", "CodigoDependencia", "NombreDependencia"]
+        return pl.DataFrame(filas, schema=columnas, orient="row")
+
+    base = catalogo((1, "CEAR", 24, "Servicio de Salud Del Reloncaví"), (2, "SAR", 24, "SEREMI de Salud"))
+    nuevos = catalogo((1, "Otro", 24, "x"), (3, "SAPU", 24, "Servicio de Salud Reloncaví"))
+    assert completar(base, nuevos).rows() == [
+        *base.rows(),
+        (3, "SAPU", 24, "Servicio de Salud Del Reloncaví"),
+    ]
+
+
+def test_una_descarga_cortada_no_se_acepta(tmp_path, monkeypatch):
+    class Respuesta(BytesIO):
+        headers = {"Content-Length": "100"}
+
+    monkeypatch.setattr(descargar, "abrir", lambda url: Respuesta(b"x" * 40))
+    with pytest.raises(URLError, match="40 de 100"):
+        descargar.bajar("", tmp_path / "a.zip")
+
+
+def test_no_reemplaza_por_un_archivo_incompleto(tmp_path):
+    antes, nuevo = tmp_path / "a.csv", tmp_path / "a.tmp"
+    antes.write_text("x" * 100)
+    nuevo.write_text("x" * 50)
+    with pytest.raises(ValueError, match="más chico"):
+        descargar.reemplazar(nuevo, antes)
+    assert antes.stat().st_size == 100
 
 
 def test_cada_causa_tiene_una_sola_seccion():

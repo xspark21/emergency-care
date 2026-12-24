@@ -10,6 +10,9 @@ REF_DIR = ROOT / "data" / "reference"
 CAUSAS_CIE11 = ROOT / "deis-cie11" / "causas.csv"
 
 BASE_ESTABLECIMIENTOS = REF_DIR / "Base de Establecimientos 2025.xlsx"
+# El catálogo que el ministerio mantiene al día. Solo se usa para los establecimientos que faltan en la
+# base de 2025, porque en él varios centros respiratorios figuran con tipo "Otro".
+ESTABLECIMIENTOS_NUEVOS = REF_DIR / "establecimientos.csv"
 MAESTRO_COMUNAS = REF_DIR / "Maestro de comunas, provincias y regiones con su respectivo código.csv"
 
 FDB = FINAL_DIR / "fdb.parquet"  # base completa
